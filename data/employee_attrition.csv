@@ -1,0 +1,17 @@
+employee_id,department,age,tenure_years,monthly_income,overtime,job_satisfaction,attrition
+E001,Sales,24,1,28000,Yes,2,Yes
+E002,IT,29,4,52000,No,4,No
+E003,HR,31,6,45000,No,3,No
+E004,Sales,26,2,31000,Yes,1,Yes
+E005,Finance,38,10,68000,No,4,No
+E006,IT,27,3,49000,Yes,2,Yes
+E007,Operations,42,12,59000,No,3,No
+E008,Sales,23,1,26000,Yes,2,Yes
+E009,Finance,34,7,61000,No,4,No
+E010,Operations,30,5,42000,No,3,No
+E011,IT,25,2,40000,Yes,1,Yes
+E012,HR,36,9,55000,No,4,No
+E013,Sales,41,11,65000,No,3,No
+E014,Operations,28,3,36000,Yes,2,Yes
+E015,Finance,29,4,47000,No,3,No
+E016,IT,33,8,63000,No,4,No

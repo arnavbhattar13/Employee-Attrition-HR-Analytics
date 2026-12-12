@@ -1,0 +1,6 @@
+department,employees,employees_left,attrition_rate
+Finance,3,0,0.0
+HR,2,0,0.0
+IT,4,2,50.0
+Operations,3,1,33.3
+Sales,4,3,75.0
